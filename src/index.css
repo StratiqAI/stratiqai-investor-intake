@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-stone-100 text-stone-900 antialiased;
+}
+
+/* StratiqAI focus ring */
+input:focus,
+select:focus,
+textarea:focus,
+button:focus-visible {
+  @apply outline-none ring-2 ring-strat-mid ring-offset-2;
+}
